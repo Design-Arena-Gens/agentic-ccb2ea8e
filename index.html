@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banana Line Art</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #ffffff;
+            padding: 20px;
+        }
+
+        .svg-container {
+            width: 100%;
+            max-width: 800px;
+            height: auto;
+        }
+
+        svg {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div class="svg-container">
+        <svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
+            <!-- Main banana body outline -->
+            <path d="M 150 200 Q 250 150, 400 160 Q 550 170, 650 200 Q 700 220, 680 240 Q 650 260, 600 255 Q 450 245, 300 250 Q 200 255, 150 240 Q 130 230, 150 200 Z"
+                  fill="none"
+                  stroke="#000000"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"/>
+
+            <!-- Inner contour line for depth -->
+            <path d="M 160 210 Q 250 165, 400 172 Q 550 180, 645 210"
+                  fill="none"
+                  stroke="#000000"
+                  stroke-width="1.5"
+                  stroke-linecap="round"/>
+
+            <!-- Bottom inner contour -->
+            <path d="M 165 230 Q 300 240, 600 245"
+                  fill="none"
+                  stroke="#000000"
+                  stroke-width="1.5"
+                  stroke-linecap="round"/>
+
+            <!-- Texture lines - ridges along the banana -->
+            <path d="M 220 185 Q 220 200, 218 220"
+                  fill="none"
+                  stroke="#000000"
+                  stroke-width="1"
+                  stroke-linecap="round"/>
+
+            <path d="M 280 175 Q 280 195, 278 225"
+                  fill="none"
+                  stroke="#000000"
+                  stroke-width="1"
+                  stroke-linecap="round"/>
+
+            <path d="M 350 172 Q 350 195, 348 230"
+                  fill="none"
+                  stroke="#000000"
+                  stroke-width="1"
+                  stroke-linecap="round"/>
+
+            <path d="M 420 172 Q 420 195, 418 232"
+                  fill="none"
+                  stroke="#000000"
+                  stroke-width="1"
+                  stroke-linecap="round"/>
+
+            <path d="M 490 175 Q 490 195, 488 235"
+                  fill="none"
+                  stroke="#000000"
+                  stroke-width="1"
+                  stroke-linecap="round"/>
+
+            <path d="M 560 182 Q 560 200, 558 238"
+                  fill="none"
+                  stroke="#000000"
+                  stroke-width="1"
+                  stroke-linecap="round"/>
+
+            <path d="M 620 195 Q 620 210, 618 240"
+                  fill="none"
+                  stroke="#000000"
+                  stroke-width="1"
+                  stroke-linecap="round"/>
+
+            <!-- Banana stem -->
+            <path d="M 148 200 Q 140 185, 135 170 Q 132 155, 138 145"
+                  fill="none"
+                  stroke="#000000"
+                  stroke-width="2.5"
+                  stroke-linecap="round"/>
+
+            <!-- Stem detail -->
+            <path d="M 142 175 Q 145 165, 148 155"
+                  fill="none"
+                  stroke="#000000"
+                  stroke-width="1.5"
+                  stroke-linecap="round"/>
+
+            <!-- Subtle shadow/accent marks -->
+            <path d="M 175 235 Q 185 238, 200 238"
+                  fill="none"
+                  stroke="#000000"
+                  stroke-width="0.8"
+                  stroke-linecap="round"/>
+
+            <path d="M 660 220 Q 665 228, 668 235"
+                  fill="none"
+                  stroke="#000000"
+                  stroke-width="0.8"
+                  stroke-linecap="round"/>
+
+            <!-- Tip detail -->
+            <path d="M 675 240 Q 678 238, 680 235"
+                  fill="none"
+                  stroke="#000000"
+                  stroke-width="1.2"
+                  stroke-linecap="round"/>
+        </svg>
+    </div>
+</body>
+</html>
